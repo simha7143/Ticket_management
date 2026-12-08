@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Dedicated local browser-test database
+/e2e-test.db
+/e2e-test.db-journal
+/e2e-test.db-shm
+/e2e-test.db-wal
